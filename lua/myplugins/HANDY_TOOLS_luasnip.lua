@@ -5,6 +5,7 @@ return {
     -- install jsregexp (optional!).
     build = 'make install_jsregexp',
     event = { 'InsertEnter', [[ModeChanged *:[vV\x16]*]] },
+    dependencies = { 'rafamadriz/friendly-snippets' },
     init = function()
         local augroup_luasnip = vim.api.nvim_create_augroup('luasnip', {})
         vim.api.nvim_create_autocmd({ 'BufEnter' }, {
